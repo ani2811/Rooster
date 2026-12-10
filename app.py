@@ -1,10 +1,4 @@
 import streamlit as st
-try:
-    import openpyxl
-    st.success(f"openpyxl installed: {openpyxl.__version__}")
-except Exception as e:
-    st.error(f"openpyxl error: {repr(e)}")
-import streamlit as st
 import pandas as pd
 import calendar, re, io, zipfile
 from datetime import date, datetime
